@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="javacript.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!---Header-->
+    <div class=" sticky top-0 z-50 flex px-4 justify-between md:justify-around flex bg-white py-2 shadow-sm">
+        <div>
+            <h1 class=" text-lg md:text-xl font-bold text-black">MODERN CLOTHES</h1>
+        </div>
+        <nav class="hidden md:flex gap-3">
+            <ul class="flex gap-3">
+                <li class="font-medium hover:text-blue-500 duration-400">
+                    <a href="index.html">HOME</a>
+                </li>
+                <li class="font-medium hover:text-blue-500 duration-400">
+                    <a href="men.html">MEM</a>
+                </li>
+                <li class="font-medium hover:text-blue-500 duration-400">
+                    <a href="women.html">WOMEN</a>
+                </li>
+                <li class="font-medium hover:text-blue-500 duration-400">
+                    <a href="boy.html">BOY</a>
+                </li>
+                <li class="font-medium hover:text-blue-500 duration-400">
+                    <a href="girld.html">GIRL</a>
+                </li>
+                
+            </ul>
+        </nav>
+
+        <div class="flex gap-3 items-center">
+            <div class="relative hover:text-blue-500 duration-400 cursor-pointer text-lg">
+                <a href="productCart.html">
+                    <i id="cart-icon" class="fa-solid fa-bag-shopping"></i>
+                </a>
+                <span id="cart-count"
+                    class="hidden absolute -top-2 -right-2 bg-red-500 text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+            </div>
+            <div class="font-medium text-red-400 hover:text-red-500 duration-400 cursor-pointer">login</div>
+        </div>
+
+        <!--Menue-->
+        <div onclick="menue()" class="md:hidden hover:text-blue-500 duration-300 cursor-pointer">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+
+    <!--Menue phone-->
+    <nav id="menue" class="px-4 hidden">
+        <ul class=" flex flex-col ">
+            <li class="font-medium hover:text-blue-500 hover:bg-gray-200 duration-400">
+                <a href="index.html">HOME</a>
+            </li>
+            <li class="font-medium hover:text-blue-500 hover:bg-gray-200 duration-400">
+                <a href="men.html">MEM</a>
+            </li>
+            <li class="font-medium hover:text-blue-500 hover:bg-gray-200 duration-400">
+                <a href="women.html">WOMEN</a>
+            </li>
+            <li class="font-medium hover:text-blue-500 hover:bg-gray-200 duration-400">
+                <a href="boy.html">BOY</a>
+            </li>
+            <li class="font-medium hover:text-blue-500 hover:bg-gray-200 duration-400">
+                <a href="girl.html">GIRL</a>
+            </li>
+           
+        </ul>
+    </nav>
+
+
+    <!--Product-->
+    <div>
+        <h1 class="font-bold text-2xl text-center my-3">NEW ARRIVALS</h1>
+    </div>
+    <div class=" mx-2 sm:mx-10 lg:mx-25">
+        <div id="womenproduct" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5 p-4">
+
+        </div>
+
+
+    </div>
+
+    <!--Shop by Category-->
+    <div>
+        <div>
+            <h1 class="font-bold text-2xl text-center my-3">SHOP BY CATEGORY</h1>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 mx-2 sm:mx-10 lg:mx-25 gap-5">
+            <a href="Men.html">
+                <div class=" w-full relative cursor-pointer">
+                    <div class="h-70">
+                        <img src="https://i.pinimg.com/736x/c8/58/fa/c858fac1eabc35b54a9b9d4d51c79542.jpg"
+                            class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <h1 class=" text-2xl text-white font-bold">
+                            CLOTHES MEN
+                        </h1>
+                    </div>
+                </div>
+            </a>
+
+            <a href="Women.html">
+                <div class="w-full relative cursor-pointer">
+                    <div class="h-70">
+                        <img src="https://i.pinimg.com/736x/35/fd/d6/35fdd6010f8abcfc2cd23e27bd0cacb6.jpg"
+                            class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <h1 class=" text-2xl text-white font-bold">
+                            CLOTHES WOMEN
+                        </h1>
+                    </div>
+                </div>
+            </a>
+
+            <a href="Girld.html">
+                <div class="w-full relative cursor-pointer">
+                    <div class="h-70">
+                        <img src="https://i.pinimg.com/736x/41/be/48/41be48f94ea83709ec7137fcb4149004.jpg"
+                            class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <h1 class=" text-2xl text-white font-bold">
+                            CLOTHES GIRLS
+                        </h1>
+                    </div>
+                </div>
+            </a>
+
+            <a href="Boy.html">
+                <div class="w-full relative cursor-pointer">
+                    <div class="h-70">
+                        <img src="https://i.pinimg.com/1200x/11/61/d9/1161d9981f76815eaf971e9237ca6630.jpg"
+                            class="w-full h-full object-cover">
+                    </div>
+
+                    <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                        <h1 class=" text-2xl text-white font-bold">
+                            CLOTHES BOYS
+                        </h1>
+                    </div>
+                </div>
+            </a>
+
+
+        </div>
+    </div>
+
+    <!--best sale-->
+    <div>
+        <div>
+            <h1 class="font-bold text-2xl text-center my-3">BEST SALLERS</h1>
+        </div>
+        <div class=" mx-2 sm:mx-10 lg:mx-25">
+            <div id="bestsale" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5 p-4">
+            </div>
+        </div>
+    </div>
+
+    <!-- Trust Bedges-->
+    <div class="bg-black/10">
+        <h1 class="font-bold text-2xl text-center pt-5">TRUST BEDGES</h1>
+        <div class=" px-2 sm:px-10 lg:px-25 grid grid-cols-2 md:grid-cols-4 gap-5 ">
+
+            <div class=" flex gap-2 items-center py-5 text-center justify-center">
+                <div class="w-20">
+                    <img src="./image/delivery.png" alt="">
+                </div>
+                <div>
+                    <h1 class="text-red-500 text-lg font-bold">FREE SHIPPING</h1>
+                    <p class="font-medium text-black/50">OVER (75$)</p>
+                </div>
+            </div>
+
+            <div class=" flex gap-2 items-center py-5 text-center justify-center">
+                <div class="w-20">
+                    <img src="./image/secure.png" alt="">
+                </div>
+                <div>
+                    <h1 class="text-red-500 text-lg font-bold">SECURE PAYMENT</h1>
+                    <p class="font-medium text-black/50">(SSL)</p>
+                </div>
+            </div>
+
+            <div class=" flex gap-2 items-center py-5 text-center justify-center">
+                <div class="w-20">
+                    <img src="./image/backreturn.png" alt="">
+                </div>
+                <div>
+                    <h1 class="text-red-500 text-lg font-bold">30 DAYS </h1>
+                    <p class="text-red-500 text-lg font-bold">RETURN </p>
+                </div>
+            </div>
+
+            <div class=" flex gap-2 items-center py-5 text-center justify-center">
+                <div class="w-20">
+                    <img src="./image/support.png" alt="">
+                </div>
+                <div>
+                    <h1 class="text-red-500 text-lg font-bold">24/7 </h1>
+                    <p class="text-red-500 text-lg font-bold">SUPPORT </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--Footer-->
+    <div class="bg-[#0a1626] text-gray-400 font-sans pt-6 pb-4 px-4 sm:px-10 md:px-16 lg:px-24">
+        <div class="flex flex-col items-center text-center mb-6">
+            <h1 class="font-bold text-2xl text-center my-3">NEWSLETTER SIGNUP</h1>
+
+            <div class="w-full flex flex-col md:flex-row justify-between items-center gap-4 max-w-5xl">
+                <div class="text-center md:text-left">
+                    <h2 class="font-bold text-lg text-white inline-block">STAY CONNECTED</h2>
+                    <span class="hidden md:inline text-white mx-1">|</span>
+                    <p class="text-sm text-gray-300 inline-block md:block mt-1 md:mt-0">Sign up for 10% off your first
+                        order!</p>
+                </div>
+
+                <div class="w-full md:w-auto flex items-center max-w-md shadow-sm">
+                    <input type="email"
+                        class="w-full md:w-64 bg-white px-3 py-1.5 text-sm text-black placeholder-gray-400 outline-none"
+                        placeholder="Email">
+                    <button
+                        class="bg-[#e2792d] hover:bg-[#c96520] transition-colors text-white text-xs font-bold tracking-wider px-5 py-2.5 shrink-0 cursor-pointer">SUBSCRIBE</button>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-gray-800/80 my-4 max-w-5xl mx-auto">
+
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 py-2 text-xs">
+            <ul class="flex gap-4 text-gray-300">
+                <li class="hover:text-white cursor-pointer transition-colors">Shop</li>
+                <li class="hover:text-white cursor-pointer transition-colors">About</li>
+                <li class="hover:text-white cursor-pointer transition-colors">FAQ</li>
+                <li class="hover:text-white cursor-pointer transition-colors">Contact</li>
+            </ul>
+
+            <div class="flex items-center gap-4 text-gray-300">
+                <i data-lucide="facebook" class="w-4 h-4 hover:text-white cursor-pointer"></i>
+                <i data-lucide="twitter" class="w-4 h-4 hover:text-white cursor-pointer"></i>
+                <i data-lucide="instagram" class="w-4 h-4 hover:text-white cursor-pointer"></i>
+                <i data-lucide="pinterest" class="w-4 h-4 hover:text-white cursor-pointer"></i>
+                <i data-lucide="youtube" class="w-4 h-4 hover:text-white cursor-pointer"></i>
+            </div>
+
+            <div class="flex items-center gap-1.5 opacity-80">
+                <span
+                    class="bg-white text-[10px] text-blue-900 font-bold px-1.5 py-0.5 rounded-sm border border-gray-300">VISA</span>
+                <span
+                    class="bg-white text-[10px] text-red-600 font-bold px-1.5 py-0.5 rounded-sm border border-gray-300">MasterCard</span>
+                <span
+                    class="bg-white text-[10px] text-blue-700 font-italic font-bold px-1.5 py-0.5 rounded-sm border border-gray-300">PayPal</span>
+                <span
+                    class="bg-white text-[10px] text-blue-500 font-bold px-1.5 py-0.5 rounded-sm border border-gray-300">Pay</span>
+                <span
+                    class="bg-white text-[10px] text-green-600 font-bold px-1.5 py-0.5 rounded-sm border border-gray-300">Secure</span>
+            </div>
+        </div>
+
+        <div class="text-center text-[10px] text-gray-500 mt-6">
+            &copy; 2024 URBAN THREADS | All Rights Reserved. Built with WooCommerce.
+        </div>
+    </div>
+
+    <script src="javacript.js"></script>
+</body>
+
+</html>

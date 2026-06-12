@@ -1,0 +1,23 @@
+.keyproduct{
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+/* animation ពេល scroll មកដល់ */
+.keyproduct.show{
+    animation: alternate 0.8s ease forwards;
+}
+
+.keystyle{
+    animation: spin 2s ease-in-out 1s infinite alternate;
+}
+
+@keyframes spin{
+    0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(20px);
+    }
+}
+
